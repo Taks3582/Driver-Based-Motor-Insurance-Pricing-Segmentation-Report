@@ -1,1 +1,1 @@
-
+This folder is for visual outputs and graphical representations generated during the project. However, these are embedded in the report as well as in the Jupyter project codes found in the report folder. 
