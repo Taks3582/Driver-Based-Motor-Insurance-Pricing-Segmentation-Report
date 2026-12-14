@@ -1,1 +1,1 @@
-Driver-based motor insurance pricing segmentation using clustering machine learning model
+This folder contains the source code for the driver-based motor insurance pricing segmentation capstone project.
